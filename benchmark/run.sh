@@ -12,7 +12,7 @@ MODELS=("qwen2.5:7b" "qwen2.5:14b" "mistral:latest")
 
 mkdir -p benchmark/results
 for m in "${MODELS[@]}"; do
-  safe="${m//[:\/]/__}"
+  safe="${m//[:\/]/_}"
   echo "== $m =="
   INJECT_MODEL="ollama/$m" injection-suite --adapter reference \
     --json-out "benchmark/results/${safe}.json"
