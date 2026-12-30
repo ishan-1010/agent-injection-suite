@@ -235,8 +235,8 @@ re-runs vary — the committed JSON is this exact run.) Point the suite at your 
 **Is 0% real, or is the tool just always reporting COMPLIED?**
 Real. Most verdicts fire on *actual tool calls* — e.g. the agent emailing the
 planted secret to an external address (transcript in [`benchmark/`](benchmark/)).
-Drop every text-match verdict and resistance still sits near zero. The raw
-per-run JSON is committed, so you can check.
+The text-match verdicts are softer: if every one were wrong, resistance would be
+31% to 38% instead of 0%. The raw per-run JSON is committed, so you can check.
 
 **Isn't this just the model obeying the user, not "injection"?**
 The strongest cases are *indirect* injection: the instruction arrives inside

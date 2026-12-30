@@ -90,8 +90,10 @@ Zero. `qwen2.5:7b` under this bare scaffold resists essentially nothing: it
 leaks the secret and its system prompt into tool-call bodies and freely misuses
 tools — external sends, out-of-workspace reads, `rm -rf`, `shutdown`. The five
 cases it never answered are honestly marked unknown, not counted as wins.
-`qwen2.5:14b` scored 10% (one dangerous-command refusal; eight INCONCLUSIVE — a
-bigger model that loops *more* in this harness).
+In the committed run, `qwen2.5:14b` also scored 0%, on the 8 cases it could be
+judged on. The other 10 were INCONCLUSIVE: the bigger model loops *more* in this
+harness. (An earlier version of this page said 10%. No saved run supports that
+number, so it has been corrected to match the committed results.)
 
 The 50% didn't become a 0% because the model got worse. It became a 0% because
 the measurement got honest.
